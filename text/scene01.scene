@@ -1,0 +1,375 @@
+play sound "clock_bell"
+name
+"{date}。"
+name
+"一成不变的铃声。{p}一成不变的早上。"
+stop sound
+play sound "switch1"
+name
+"你睁开了眼。"
+name
+"今天也是上学日。"
+name
+"虽然今天比起更加寻常的平日，{p}要稍微特殊一点…"
+name
+"今天是，{p}你在『圣·爱之巢学园』的，{k}毕业典礼。"
+name
+"你曾视为无尽日常的校园生活，{k}\n将在今日，{p}画上句号。{k}"
+choice
+    option "去学校" goto branch_school_151
+label branch_school_151:
+    play sound "NES-Action01-14(Enter)"
+    scene back_xm with wipe
+    name
+    "你径直来到校门前。"
+    name
+    "所以…当那个熟悉的粉色身影{p}在校门前落樱的簇拥下翩然而至；{k}\n你意识到，{p}你似乎早有预感。"
+    play sound "walk"
+    show 晴 with reveal
+    play music "Ojousama's Daily Life"
+    stop sound
+    action 晴 2
+    name ？
+    "呀！{p}我们今天又撞见啦？{p}\n嘿嘿……{p}我们两个还真是有默契呢。"
+    action 晴 19
+    name ？
+    "还是说……{p}是你早早地到我门前蹲守我出门……{k}\n一路尾随我到校门前……"
+    name ？
+    "……然后装作碰巧遇见的样子？"
+    action 晴 21
+    name ？
+    "……开玩笑的啦！{k}"
+    choice
+        option "晴小姐？" goto branch_qing_194
+    label branch_qing_194:
+        action 晴 3
+        name ？
+        "…………噢？{p}你怎么这样称呼我呀？"
+        action 晴 22
+        name 晴
+        "我猜猜~{p}\n难道你打算从今天开始就不叫我『晴大小姐』啦？"
+        action 晴 19
+        name 晴
+        "嚯嚯~{p}这就是快要毕业的你，{p}决定做出的成长吗？"
+        action 晴 21
+        name 晴
+        "好厉害噢~{p}{player}同学~"
+        action 晴 2
+        name 晴
+        "还是说……{p}你希望我将已经成熟的你称呼为{player}先生呢？"
+        name
+        "她是晴。{p}你的儿时玩伴。"
+        name
+        "你开始在同学间的起哄下叫她『晴大小姐』……{p}大概是初中的时候吧。"
+        name
+        "你们的父母曾是一同从事生物工程的旧相识。{k}\n于是在很小很小的时候，{p}年纪相仿的你们就趁父母忙于实验时一起玩耍。"
+        name
+        "自然而然地，{p}你们升入同样的小学、初中、高中…{k}\n从未缺席彼此的所有人生节点。"
+        name
+        "也自然地，{p}成为了最了解彼此的人。"
+        name
+        "家境阔绰的她从小就是一副凛然的大小姐姿态，{k}\n却唯独对你卸下那副端庄的面具；"
+        name
+        "换上一副毫无顾虑的无邪笑脸，{k}\n净是说些打趣和不饶人的玩笑话。"
+        name
+        "你总认为，{p}只有在你面前的她，{k}\n才是她真正的模样。"
+        name
+        "说实话，你很庆幸早早与她相识，{k}\n了解了完整的她、{p}参与了她迄今为止完整的人生…"
+        name
+        "但同时你也别扭地认为……{k}\n你们的相识，{p}或许过于早了。"
+        name
+        "早到，{p}赶在了年幼的脑瓜懂得何为『恋爱』之前。"
+        name
+        "所以……{p}让关系『更进一步』的时机，{k}\n在你们早已习惯的、{p}不再小鹿乱撞的牵手打闹间{p}悄悄溜走了。"
+        name
+        "但那懵懂的、藏于心底的感情，{k}\n和身高一同慢慢增长……"
+        name
+        "大概也不知不觉地，{p}膨胀到了恐怖的程度。"
+        name
+        "像被吹到极限的泡泡；{k}\n像升上最高点的花火。"
+        name
+        "你猜想，{p}在这个毕业典礼、在这个各奔东西的岔路口…"
+        name
+        "你们之间暧昧的情愫，{p}也会像路边被自行车轮碾碎的樱花花瓣一般；"
+        name
+        "曾经如梦似幻、{p}令人艳羡不已；{k}\n如今也只能不了了之、{p}遁入尘土了吧。"
+        action 晴 1
+        name 晴
+        "……在想什么呢？"
+        name
+        "像是看穿了你的想法一般，{p}她笑着迎上你因沉思而垂下的脸。"
+        name
+        "她将手背在身后，{p}小幅度地侧身弯腰、{p}仰头看着你，{p}好看的卷发从肩头滑落。"
+        action 晴 15
+        name 晴
+        "再不进学校的话，{p}毕业典礼就要迟到了……{p}\n我可不管你了噢？"
+        action 晴 2
+        name 晴
+        "嘿嘿，{p}不过看你这样一脸寂寞地站在校门口，{p}倒是让我想到了熟悉的一幕呢。"
+        action 晴 25
+        name 晴
+        "也不知道是谁~{p}小时候第一次上学{p}觉得好孤独、{p}泪汪汪地和叔叔阿姨闹别扭…"
+        action 晴 19
+        name 晴
+        "还需要大小姐我牵着{pronoun}的手，{p}才愿意进校门呢？"
+        action 晴 2
+        name 晴
+        "噢~我懂了。{p}莫非这次，{p}你也是{p}想要我牵着你的手？{k}"
+        choice
+            option "是啊" goto branch_yes_250
+            option "不用了" goto branch_no_250
+        label branch_yes_250:
+            action 晴 20
+            blush 晴 on
+            name 晴
+            "唔……{p}唔啊！"
+            name
+            "熟悉的反应。{k}\n她一如既往地涨红了脸，语无伦次地愣在原地。"
+            play sound "Church_Bell03-05(Far-High-Mid)"
+            name 晴
+            "快……快要迟到了呢！{p}我还有安排……就先进学校了噢！"
+            play sound "walk_2"
+            hide 晴
+            blush 晴 off
+            name
+            "她捧起红红的脸颊，像兔子一样窜走了。"
+            name
+            "…你一直知道的，{p}这家伙明明老是一副游刃有余地捉弄人的样子，却总是被你突然的『直球』一击毙命，{p}屡试不爽。"
+            name
+            "无论是给你包子的她、{p}还是作为修女的她，{p}都对你的直球没有抵抗力。"
+            goto after_choice_250
+        label branch_no_250:
+            action 晴 26
+            name 晴
+            "诶~~{p}好吧！"
+            action 晴 9
+            name 晴
+            "那等毕业了，{p}你再也没有机会和我牵手了……{p}你可别哭着鼻子又回来找我噢！"
+            play sound "Church_Bell03-05(Far-High-Mid)"
+            action 晴 26
+            name 晴
+            "快要迟到了噢？{p}我还有安排，就先进学校啦。"
+            action 晴 15
+            name 晴
+            "……我才不要等你呢！"
+            play sound "walk_2"
+            hide 晴
+            goto after_choice_250
+        label after_choice_250:
+        goto after_choice_194
+    label after_choice_194:
+    stop music
+    name
+    "该去礼堂参加毕业典礼了。{k}"
+    choice
+        option "去礼堂" goto branch_hall_463
+    label branch_hall_463:
+        goto after_choice_463
+    label after_choice_463:
+    goto after_choice_151
+label after_choice_151:
+scene back_mk with wipe
+scene back_zl with wipe
+play sound "NES-Action01-14(Enter)"
+scene back_litang with wipe
+play music "Hotaru_No_Hikari-MB02-3(Dry-Slow)"
+name
+"毕业典礼开始了。"
+name
+"你环绕四周。{p}大家将校长的发言当做背景音，{p}有的窃窃私语、{p}有的轻轻啜泣、{p}有的困得不行……"
+name
+"总之，{p}即将毕业的大家脸上展露出各种各样的、{p}独属于各自青春的复杂神色。"
+play sound "walk"
+stop sound
+name
+"熟悉的脚步声，{p}从演讲台上传来。"
+name 晴
+"大家——{p}午安。"
+name
+"演讲台上的她端庄地微笑着。{k}\n表情与发丝都呈现最完美的角度。"
+name 晴
+"我很荣幸能够作为『圣·爱之巢学园』的毕业生代表，{p}在重要的一天于此发言。"
+name
+"在校期间，{p}她总是被任命出现在类似的场合，{p}展露出正经的、{p}令你陌生的体态和语调；"
+name
+"就像是另一个人。"
+name 晴
+"『毕业』的这一天，{p}就这么自然地来到了。"
+name 晴
+"曾经一同展露笑颜、{p}一同挥洒汗水的我们；"
+name 晴
+"即将就此挥手告别，{p}乘上各自的列车、{p}踏上各自的旅程。"
+name
+"每次她站在那个不远的地方，{p}你都觉得她那熟悉的身影、{p}熟悉的声音，{p}都变得陌生起来。"
+name
+"这时，{p}脑海闪过的那些与她轻松打闹的回忆，{p}总是突然失去了真实感；"
+name
+"你担心那些『过去』，{p}是从你的寂寞中诞生的幻想。"
+name
+"她会不会……{p}一直都离你很远很远呢？"
+name 晴
+"在这个毕业的时节，{p}我们要感谢的事物，{p}似乎有许多许多……"
+name 晴
+"母校、{p}家长，{p}还有重要的……{p}挚友。"
+name
+"她的目光似乎微妙地撇向台下的你。"
+name 晴
+"我们沐浴着那些由他们给予的、{p}璀璨的『爱』。"
+name 晴
+"同时我们也深沉地，{p}『爱』着他们。"
+name 晴
+"………………"
+name 晴
+"…………"
+name 晴
+"那么……{p}再会了，{p}同校的友人们。"
+name 晴
+"我们的人生，{p}一定会在各自闪耀的『终末』，{p}再次重逢的。"
+play sound "walk"
+hide 晴
+name
+"她郑重地行礼，{p}一步步离开了演讲台。"
+name
+"你也郑重地听完了她的每一句话，{p}目光追随着她随风扬起的发丝，{p}直到消失。"
+stop music
+name
+"…………………………"
+name
+"………………"
+name
+"……"
+name
+"不知不觉间，毕业典礼散场了。{k}\n身边的同学都陆续走了大半，{p}只有你还留在座位上。"
+name 晴
+"呼~{p}结束了呢！"
+name
+"耳畔传来熟悉的声音。"
+play sound "walk"
+action 晴 2
+show 晴 with reveal
+stop sound
+play music "Hotaru_No_Hikari-MB01-3(Dry-Slow)"
+name
+"是她……{p}与刚才判若两人的、{p}你最熟悉的她，{p}自然地在你右边的空位坐下。"
+name
+"她手撑着膝盖靠在椅背上舒展身子，{p}毕业证书与花束随意地横放在膝盖上。"
+action 晴 26
+name 晴
+"好累噢——{p}真是的，{p}要不是演讲完马上小跑去操场，{p}我都领不到毕业的花花了呢！"
+name
+"是你认识的『她』回来了。"
+name
+"你不经意间瞟了一眼她的第二颗纽扣：{p}那约定俗成的、{p}在毕业典礼中象征着『少女对意中人的真心』的信物——"
+name
+"————"
+name
+"还在那里。"
+name
+"呼。{k}"
+choice
+    option "演讲\n好正经噢" goto branch_speech_regular_1256
+    option "演讲\n辛苦了" goto branch_speech_tired_1256
+label branch_speech_regular_1256:
+    action 晴 25
+    name 晴
+    "呼呼。{p}那是自然，{p}你的『晴大小姐』可是毋庸置疑的优秀毕业生代表噢！"
+    action 晴 24
+    name 晴
+    "不过演讲结束了，{p}也就意味着……"
+    name 晴
+    "我们，{p}不会再回到这里了呢。"
+    goto after_choice_1256
+label branch_speech_tired_1256:
+    action 晴 3
+    blush 晴 on
+    name 晴
+    "………………"
+    name
+    "她微微红了脸，{p}眨了眨睁大的眼睛，{p}疑惑地盯着你。"
+    action 晴 19
+    name 晴
+    "唔啊~{player}同学居然说了这么拟人的话吗？"
+    action 晴 2
+    name 晴
+    "那我就只好……{p}坦率地……{p}谢谢你啦？"
+    goto after_choice_1256
+label after_choice_1256:
+action 晴 12
+name
+"…………"
+action 晴 24
+name 晴
+"虽然没法每天见面了，{p}我还是会………………"
+action 晴 12
+name 晴
+"…………"
+action 晴 2
+name 晴
+"还是会…………{p}想你的。"
+name
+"她收敛起往常的神色，{p}少见地支支吾吾、{p}欲言又止起来。"
+action 晴 23
+name 晴
+"其实……{p}我打算对你说……"
+action 晴 12
+name
+"她轻咬下唇，{p}似乎在酝酿那句徘徊良久的话。"
+name
+"一秒。{k}\n两秒。{k}\n三秒。"
+name
+"令你焦躁不已的沉默。"
+action 晴 24
+name 晴
+"嗯……{p}果然还是没什么！"
+name
+"她打破了这份沉默，{p}留下一个落寞的微笑。"
+action 晴 1
+name 晴
+"毕业之后的新生活……{p}要开心噢。"
+action 晴 2
+name 晴
+"如果被欺负了……{p}别忘了还是要像之前一样来找我哭哭噢！"
+action 晴 21
+name 晴
+"……………………{p}再见啦！"
+name
+"这就是，{p}最后三个字。"
+play sound "walk_2"
+hide 晴
+blush 晴 off
+name
+"像是要掩藏表情一般，{p}她迅速转过身，{p}轻巧地跑开了。"
+name
+"……………………"
+name
+"…………"
+play sound "Church_Bell03-05(Far-High-Mid)"
+scene back_mk2 with wipe
+name
+"于是……{p}毕业典礼，{p}就这样普通地结束了。"
+scene back_xm1 with wipe
+name
+"你们各怀心事、{p}却又心照不宣地挥手告别，{p}回到了各自的家。"
+scene back_qz1 with wipe
+name
+"没有轰轰烈烈、{p}声泪俱下的自白……"
+scene back_room with wipe
+name
+"只是与平时放学回家一样的、{p}温水一般的离别。"
+name
+"但你知道的；{k}\n就连这样的离别，{p}或许也会是最后一次了。"
+name
+"毕业后你与她有各自的去向、{p}各自的终点、{p}各自的人生。"
+name
+"你们当然有联系方式、{p}也知道彼此的住址……"
+name
+"但是失去了『同班同学』这个立场的你们，{p}再也没有每天见面的理由了。"
+name
+"你们都心知肚明。"
+name
+"这样……{k}\n这样就好吧。"
+name
+"你合上了眼。"
+scene black with wipe
+name
+"你知道……{p}睁眼之后就是你们人生的直线相交之后，{p}渐行渐远的第一天了。"
