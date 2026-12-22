@@ -6,11 +6,13 @@
 
 由DeepSeek V4.1 Flash制作.
 
-## 编译与启动
+## 构建与启动
 
 对于软盘镜像的创建,格式化,挂载,此处不再赘述,参见[Neko Project 21/W](https://simk98.github.io/np21w/)的文档.
 
-构建需要`Open Watcom V2`,`Python 3`,`ffmpeg`，以及本目录上一级的 `98Bridge`.`compile_scene.py`的缺字回退字形取自 `C:\Windows\Fonts\simsun.ttc`.
+构建并写入软盘镜像需要`Open Watcom V2`,`Python 3`,`ffmpeg`,`98Bridge`.
+
+`compile_scene.py`的缺字回退字形取自 `C:\Windows\Fonts\simsun.ttc`.
 
 完整重建:
 
@@ -22,7 +24,7 @@ python tools\build_sfx_samples.py
 build.bat
 ```
 
-写入已有的 FAT 软盘镜像(以`imgs\lovenest.d88` 为例):
+写入已有的FAT软盘镜像(以`imgs\lovenest.d88` 为例):
 
 ```bat
 python tools\install_to_d88.py ..\imgs\lovenest.d88
@@ -61,10 +63,10 @@ LOVENEST
 
 - [MuScriptor](https://github.com/muscriptor/muscriptor),用于扒谱.
 
-- [WaveTone](https://github.com/muscriptor/muscriptor),用于扒谱.
+- [WaveTone](https://ackiesound.ifdef.jp/index.html),用于扒谱.
 
 - 当然,还有原游戏[爱之巢~V0.098](https://store.steampowered.com/app/5184600/Love_Nest_V0098).
 
 ## LICENSE
 
-除资源文件外,适用AGPL-3.0.
+除资源文件外,AGPL-3.0.
